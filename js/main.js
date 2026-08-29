@@ -830,7 +830,7 @@ document.addEventListener('DOMContentLoaded', () => {
   
   operixDiv.innerHTML = `
     Powered by 
-    <a href="https://www.instagram.com/operixsys?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" style="text-decoration: none; color: white; background: #1e3a8a; padding: 2px 10px; border-radius: 6px; font-weight: 800; font-size: 14px; letter-spacing: 0.5px; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(30, 58, 138, 0.4); transition: transform 0.2s ease, background 0.2s ease;">
+    <a href="https://www.operixsys.online/" target="_blank" style="text-decoration: none; color: white; background: #1e3a8a; padding: 2px 10px; border-radius: 6px; font-weight: 800; font-size: 14px; letter-spacing: 0.5px; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(30, 58, 138, 0.4); transition: transform 0.2s ease, background 0.2s ease;">
       Operix
     </a>
   `;
